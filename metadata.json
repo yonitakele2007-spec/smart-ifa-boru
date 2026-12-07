@@ -1,0 +1,8 @@
+{
+  "name": "Ifa Boru Dima Secondary School Platform",
+  "description": "Advanced School Management System, Student Study System, and Super Admin Dashboard for Ifa Boru Dima Secondary School. Developed by Problem Solvers Team.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
